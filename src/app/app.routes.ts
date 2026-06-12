@@ -5,5 +5,5 @@ import { DataForm } from './data-form/data-form';
 export const routes: Routes = [
     {path: 'templateForm', component: TemplateForm },
     {path: 'dataForm', component: DataForm },
-    {path: '', pathMatch: 'full', redirectTo: 'templateForm' },
+    {path: '', pathMatch: 'full', redirectTo: 'dataForm' },
 ];
